@@ -56,6 +56,8 @@ nfpms:
         dst: /etc/fail2ban/filter.d/
       - src: ./assets/fail2ban/filter.d/rsync-proxy-connection.conf
         dst: /etc/fail2ban/filter.d/
+      - src: ./assets/fail2ban/filter.d/rsync-proxy-queue.conf
+        dst: /etc/fail2ban/filter.d/
       - src: ./assets/logrotate.conf
         dst: /etc/logrotate.d/rsync-proxy
 
